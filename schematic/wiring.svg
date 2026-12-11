@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="439" viewBox="0 0 900 439" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Wireless Power Car — Wireless charging and motor circuit</title><desc id="desc">9 V stationary transmitter • regulated receiver • single 2.7 V supercapacitor</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#16695e"/></marker></defs>
+<rect x="1" y="1" width="898" height="437" rx="16" fill="#fff" stroke="#b7c9d5"/>
+<rect x="1" y="1" width="898" height="7" rx="3" fill="#16695e"/>
+<text x="28" y="44" fill="#16283a" font-size="26" font-weight="700">Wireless charging and motor circuit</text>
+<text x="28" y="69" fill="#42596d" font-size="15">9 V stationary transmitter • regulated receiver • single 2.7 V supercapacitor</text>
+<rect x="24" y="110" width="130" height="61" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="89" y="137.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">PS1</text>
+<text x="89" y="158.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">9 V DC</text>
+<rect x="183" y="110" width="125" height="61" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="245.5" y="137.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">TX1</text>
+<text x="245.5" y="158.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Track coil</text>
+<rect x="413" y="110" width="142" height="61" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="484" y="137.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">RX1</text>
+<text x="484" y="158.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Regulated 5 V</text>
+<rect x="650" y="110" width="167" height="61" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="733.5" y="137.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">U1 · Buck</text>
+<text x="733.5" y="158.5" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Set to 2.50 V</text>
+<polyline points="154,141 183,141" fill="none" stroke="#b3442b" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="311,141 403,141" fill="none" stroke="#16695e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="356" y="126" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Air gap</text>
+<polyline points="555,141 650,141" fill="none" stroke="#b3442b" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="734,171 734,200 87,200 87,254" fill="none" stroke="#b3442b" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="425" y="190" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">2.50 V CHARGE</text>
+<g transform="translate(87 254)"><path d="M0 0H36 M53 0H90" stroke="#16283a" stroke-width="2.3"/><path d="M36 -8V8L53 0Z M53 -9V9" fill="none" stroke="#16283a" stroke-width="2"/></g>
+<text x="132" y="242" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">D1 · SS34</text>
+<polyline points="177,254 201.7,254 210.8,248 222.5,260 234.2,248 245.9,260 257.6,248 269.3,260 281,254 307,254" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="242" y="243" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">R1 · 22 Ω / 1 W</text>
+<polyline points="307,254 374,254" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="337" cy="254" r="4" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<rect x="374" y="246" width="45" height="16" rx="2" fill="white" stroke="#b3442b" stroke-width="1.6"/>
+<text x="396" y="236" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">F1 · 1 A</text>
+<polyline points="419,254 446,254" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="448" cy="254" r="3" fill="white" stroke="#16283a" stroke-width="1.8"/>
+<circle cx="506" cy="254" r="3" fill="white" stroke="#16283a" stroke-width="1.8"/>
+<polyline points="450,252 502,237" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="477" y="228" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">SW1 · Run</text>
+<polyline points="510,254 545,254" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="545" y="223" width="141" height="63" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="616" y="249" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">U2 · Boost</text>
+<text x="616" y="271" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Set to 3.0 V</text>
+<polyline points="686,254 777,254 777,279" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="742" cy="254" r="4" fill="#16283a" stroke="none" stroke-width="1.8"/>
+<rect x="710" y="279" width="134" height="49" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<text x="777" y="309.5" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">M1 · Motor</text>
+<polyline points="777,328 777,364 337,364" fill="none" stroke="#495d70" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="337,254 337,305" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="328,305 346,305" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="328,313 346,313" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="337,313 337,364" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="351" y="313" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">C1 · 10 F / 2.7 V</text>
+<polyline points="616,364 616,372" fill="none" stroke="#495d70" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="606,372 626,372" fill="none" stroke="#495d70" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="609,376 623,376" fill="none" stroke="#495d70" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="612,380 620,380" fill="none" stroke="#495d70" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="616,286 616,364" fill="none" stroke="#495d70" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="616" cy="364" r="4" fill="#495d70" stroke="none" stroke-width="1.8"/>
+<path d="M777 254H860V283 M852 283h16 M852 299h16l-8-16z M860 299v65h-83" stroke="#16283a" stroke-width="2" fill="none"/>
+<text x="870" y="321" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">D2</text>
+<text x="28" y="413" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">RX1, U1, C1 and U2 share the car return. The transmitter has a separate return.</text>
+</svg>
