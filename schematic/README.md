@@ -6,6 +6,8 @@ The track and car have separate electrical grounds. A buck, Schottky diode and r
 
 [![Open full-size wiring schematic](wiring.svg)](wiring.svg)
 
+[Run the LTspice model or view its screenshot](ltspice/README.md)
+
 ## Connections
 
 | From | To | Notes |
