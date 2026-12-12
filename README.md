@@ -1,17 +1,15 @@
 # Wireless Power Car
 
-A lightweight track car that picks up power over one inductive charging zone. The first milestone is stationary charging and a short run from the stored energy. A later test measures whether a moving pass can fund a full lap.
+A lightweight track car that picks up power over one inductive charging zone. The first milestone is stationary charging and a short run from the stored energy. A later test measures whether a moving pass can fund a full lap. Parts for the one-zone prototype cost about **Rp260.000–352.000** before shipping and tools.
 
-![Project overview](visuals/overview.svg)
-
-**Parts budget** Rp260.000–352.000 for the one-zone prototype, before shipping and tools. See the BOM for price sources.
+[![Build overview for the track car and its inductive charging zone](visuals/overview.svg)](visuals/README.md)
 
 ## Project files
 
-- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
-- [Bill of materials](bom/README.md) with quantities, prices and purchase links
-- [Wiring schematic](schematic/README.md) with pin connections and checks
-- [Visual overview](visuals/README.md) with its full-size drawing
+- [Visual overview](visuals/README.md) of the car and its inductive charging zone
+- [Bill of materials](bom/README.md) with quantities, prices, and purchase links
+- [Wiring schematic](schematic/README.md) for the receiver, supercapacitor, and motor
+- [LTspice simulation](schematic/ltspice/README.md) with an editable charge-and-run model, screenshot, and reference measurements
 
 ## First build
 
