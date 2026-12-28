@@ -15,3 +15,8 @@ An LTspice model covers a stationary charge followed by a short motor run. The f
 - [LTspice charge-and-run model](schematic/ltspice/README.md)
 - [Build and test plan](tests/README.md)
 - [Bill of materials](bom/README.md)
+
+---
+
+**Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
+**Generated with** AI: Codex (OpenAI)
